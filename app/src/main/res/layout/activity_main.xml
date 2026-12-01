@@ -1,0 +1,32 @@
+<?xml version="1.0" encoding="utf-8"?>
+<ScrollView xmlns:android="http://schemas.android.com/apk/res/android"
+    android:layout_width="match_parent" android:layout_height="match_parent"
+    android:fillViewport="true">
+
+    <LinearLayout
+        android:layout_width="match_parent" android:layout_height="wrap_content"
+        android:orientation="vertical" android:padding="20dp">
+
+        <TextView android:id="@+id/tvHeader" android:layout_width="match_parent"
+            android:layout_height="wrap_content" android:text="@string/app_header"
+            android:textStyle="bold" android:textColor="#1A237E" android:layout_marginBottom="16dp"/>
+
+        <TextView android:id="@+id/tvTitle1" android:layout_width="match_parent" android:layout_height="wrap_content"
+            android:text="@string/lesson1_title" android:textStyle="bold" android:textColor="#0D47A1"/>
+        <TextView android:id="@+id/tvBody1" android:layout_width="match_parent" android:layout_height="wrap_content"
+            android:text="@string/lesson1_body" android:layout_marginBottom="16dp"/>
+
+        <TextView android:id="@+id/tvTitle2" android:layout_width="match_parent" android:layout_height="wrap_content"
+            android:text="@string/lesson2_title" android:textStyle="bold" android:textColor="#0D47A1"/>
+        <TextView android:id="@+id/tvBody2" android:layout_width="match_parent" android:layout_height="wrap_content"
+            android:text="@string/lesson2_body" android:layout_marginBottom="16dp"/>
+
+        <TextView android:id="@+id/tvTitle3" android:layout_width="match_parent" android:layout_height="wrap_content"
+            android:text="@string/lesson3_title" android:textStyle="bold" android:textColor="#0D47A1"/>
+        <TextView android:id="@+id/tvBody3" android:layout_width="match_parent" android:layout_height="wrap_content"
+            android:text="@string/lesson3_body" android:layout_marginBottom="24dp"/>
+
+        <Button android:id="@+id/btnSettings" android:layout_width="match_parent"
+            android:layout_height="wrap_content" android:text="@string/settings"/>
+    </LinearLayout>
+</ScrollView>

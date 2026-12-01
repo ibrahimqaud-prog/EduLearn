@@ -1,0 +1,18 @@
+<resources>
+    <string name="app_name">EduLearn</string>
+    <string name="app_header">Science Basics</string>
+    <string name="settings">Settings</string>
+    <string name="language">Language</string>
+    <string name="text_size">Text size</string>
+    <string name="size_small">Small</string>
+    <string name="size_medium">Medium</string>
+    <string name="size_large">Large</string>
+    <string name="save">Save</string>
+    <string name="saved">Preferences saved</string>
+    <string name="lesson1_title">1. The Water Cycle</string>
+    <string name="lesson1_body">Water evaporates from oceans and lakes, rises as vapor, cools into clouds (condensation), and returns to Earth as rain or snow (precipitation).</string>
+    <string name="lesson2_title">2. Photosynthesis</string>
+    <string name="lesson2_body">Plants use sunlight, water and carbon dioxide to make glucose and release oxygen. This happens in the chloroplasts of leaf cells.</string>
+    <string name="lesson3_title">3. Gravity</string>
+    <string name="lesson3_body">Gravity is the force that pulls objects toward each other. It keeps us on the ground and the Moon in orbit around the Earth.</string>
+</resources>

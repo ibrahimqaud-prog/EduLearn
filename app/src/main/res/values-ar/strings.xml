@@ -1,0 +1,18 @@
+<resources>
+    <string name="app_name">إديو ليرن</string>
+    <string name="app_header">أساسيات العلوم</string>
+    <string name="settings">الإعدادات</string>
+    <string name="language">اللغة</string>
+    <string name="text_size">حجم النص</string>
+    <string name="size_small">صغير</string>
+    <string name="size_medium">متوسط</string>
+    <string name="size_large">كبير</string>
+    <string name="save">حفظ</string>
+    <string name="saved">تم حفظ التفضيلات</string>
+    <string name="lesson1_title">١. دورة الماء</string>
+    <string name="lesson1_body">يتبخر الماء من المحيطات والبحيرات، ويصعد كبخار، ثم يتكاثف مكوّنًا السحب، ويعود إلى الأرض على شكل مطر أو ثلج.</string>
+    <string name="lesson2_title">٢. البناء الضوئي</string>
+    <string name="lesson2_body">تستخدم النباتات ضوء الشمس والماء وثاني أكسيد الكربون لإنتاج الجلوكوز وإطلاق الأكسجين، وذلك في البلاستيدات الخضراء داخل خلايا الأوراق.</string>
+    <string name="lesson3_title">٣. الجاذبية</string>
+    <string name="lesson3_body">الجاذبية هي القوة التي تجذب الأجسام بعضها إلى بعض. وهي تبقينا على الأرض وتُبقي القمر في مداره حول الأرض.</string>
+</resources>
